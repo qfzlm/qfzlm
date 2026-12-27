@@ -1,0 +1,34 @@
+name: Chengdu banner
+on:
+  workflow_dispatch:
+  schedule:
+    # UTC, with a second chance 23 minutes after each transition
+    - cron: '0,23 1,9,12,21 * * *'
+
+permissions: {}
+concurrency:
+  group: chengdu-banner
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Update the first image if needed
+        shell: bash
+        env:
+          BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          python3 .github/banner.py
+          if git diff --quiet -- README.md; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Update Chengdu banner" -- README.md
+          git push origin "HEAD:refs/heads/$BRANCH"

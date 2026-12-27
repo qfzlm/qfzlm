@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="206" viewBox="0 0 540 206" role="img" aria-labelledby="title">
+  <title id="title">Fedora Linux · KDE Plasma, Business Administration, Chengdu, China</title>
+  <style>
+    text {font: 21px 'Noto Sans Mono',Consolas,monospace; fill:#e1e7fb}
+    .mint {fill:#87e5bb} .blue {fill:#b0bfff}
+    @media (prefers-reduced-motion:no-preference) {
+      #reveal {animation:type 1.08s steps(9,end) both}
+      @keyframes type {from {width:0px} to {width:117px}}
+    }
+  </style>
+  <clipPath id="command"><rect id="reveal" x="228" y="42" width="117" height="32"/></clipPath>
+  <rect width="540" height="206" rx="10" fill="#111522"/>
+  <path d="M1 39H539" stroke="#33394e"/>
+  <path d="M19 20l6-6 6 6-6 6z" fill="none" stroke="#b0bfff" stroke-width="2"/>
+  <text x="43" y="26" style="font-size:17px;fill:#bbc6de">Konsole   ~/profile</text>
+  <text x="18" y="66"><tspan class="mint">qfzlm</tspan>@<tspan class="blue">fedora</tspan> ~ $</text>
+  <text x="228" y="66" textLength="117" lengthAdjust="spacingAndGlyphs" clip-path="url(#command)">fastfetch</text>
+  <text x="18" y="98" class="blue">OS<tspan x="18" dy="29">Study</tspan><tspan x="18" dy="29">Location</tspan></text>
+  <text x="143" y="98">Fedora Linux · KDE Plasma<tspan x="143" dy="29">Business Administration</tspan><tspan x="143" dy="29">Chengdu, China</tspan></text>
+  <path d="M20 173l7 7-7 7" stroke="#87e5bb" stroke-width="3" fill="none"/>
+  <path d="M39 171h10v18H39z" fill="#e1e7fb"/>
+</svg>
