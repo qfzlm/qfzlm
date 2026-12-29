@@ -1,4 +1,4 @@
-![Chengdu from the window, with the twin towers and a black cat](assets/noon.webp)
+![Chengdu from the window, with the twin towers and a black cat](assets/rain.webp)
 
 # qfzlm
 
